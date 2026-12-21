@@ -1,0 +1,11 @@
+Selected Service log lines in request order. Query strings omitted. TRACE records request start (Unix ms), path, HTTP status, response finished, bytes, elapsed ms and error body.
+
+-> GET /device-info
+hls-converter - Testing video hw accel for profile: qsv-linux
+-> GET /hlsv2/oneA/video0/segment113.m4s
+TRACE 1797870266693 /oneA/video0/segment113.m4s 200 true 4707420 964
+-> GET /hlsv2/oneB/video0/segment113.m4s
+-> GET /device-info
+hls-converter - Testing video hw accel for profile: qsv-linux
+hls-converter oneB will be destroyed due to passing concurrency of 1
+TRACE 1797870278207 /oneB/video0/segment113.m4s 500 true 76 174 {"error":{"code":30,"message":"Failed to read media segment: stream ended"}}
